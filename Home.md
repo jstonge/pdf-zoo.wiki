@@ -35,10 +35,10 @@ This is why the PDF Zoo exists: **different documents require different tools**,
 
 Explore our curated collection of PDF and OCR tools organized by capability:
 
-### 📚 [OCR Solutions](Modern-Model‐Based-OCR)
+### 📚 [OCR Solutions](Model‐Based-OCR)
 - **[Traditional OCR](Traditional-Classic-OCR-Engines)** - Time-tested engines like Tesseract
-- **[Modern Neural OCR](Modern-Model‐Based-OCR)** - Deep learning-powered tools
-- **[LLM-Based OCR](Modern-LLM‐Based-OCR)** - Latest multimodal language models
+- **[Modern Neural OCR](Model‐Based-OCR)** - Deep learning-powered tools
+- **[LLM-Based OCR](LLM‐Based-OCR)** - Latest multimodal language models
 - **[Layout Analysis](Advanced-OCR-with-Layout-Analysis)** - Advanced document understanding
 
 ### 🔧 [Processing Tools](OCR‐Enabled-Toolkits--Libraries-that-include-OCR-as-one-feature-among-many-document-processing-tools.)
