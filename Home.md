@@ -7,9 +7,7 @@ Welcome to the **PDF Zoo** - a comprehensive collection of tools, libraries, and
 
 PDF parsing has evolved from simple OCR to sophisticated layout understanding and vision-language models. Learn about the [history and ongoing challenges](The-PDF-Parsing-Challenge) of document processing and why different tools exist for different needs.
 
-## ⭐ My Favorites
-
-Based on extensive testing, here are some standout tools worth trying first:
+## ⭐ My Faves
 
 - **[olmocr](olmocr)** - Currently one of the most accurate OCR tools available, leveraging cutting-edge vision-language models
 - **[PyMuPDF](PyMuPDF)** - Excellent documentation, cost-effective to run, and reliable for most PDF processing tasks  
