@@ -1,0 +1,4 @@
+ - [tesseract's tips to improve output quality]https://tesseract-ocr.github.io/tessdoc/ImproveQuality.html
+ - [pdfminer.six's converting pdf to text](https://pdfminersix.readthesrc.io/en/latest/topic/converting_pdf_to_text.html)
+ - [pypdf's why extraction is hard](https://pypdf.readthesrc.io/en/latest/user/extract-text.html#why-text-extraction-is-hard)
+ - [OCR vs text extraction](https://pypdf.readthesrc.io/en/latest/user/extract-text.html#ocr-vs-text-extraction)
