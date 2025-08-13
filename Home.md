@@ -47,6 +47,9 @@ Explore our curated collection of PDF and OCR tools organized by capability:
 - **[Text Extraction](Text-Extraction-(Not-OCR))** - Non-OCR text extraction
 - **[Text Structuring](Structuring-unstructured-text-using-LLMs)** - LLM-powered data extraction
 
+### ☁️ [Cloud Services](Cloud-Document-Processing-Services)
+- **[Cloud Document Processing](Cloud-Document-Processing-Services)** - Enterprise managed APIs
+
 ## 📋 Entry Format
 
 Each tool entry follows this standardized format:
@@ -77,6 +80,7 @@ Our classification system helps you find tools by type and functionality:
 | `#llm` | Large language model-based OCR |
 | `#toolkit` | Multi-purpose libraries with various features |
 | `#ocr-free` | Transformer models that bypass traditional OCR |
+| `#cloud` | Enterprise cloud-based document processing services |
 
 ### Functionality Tags
 | Tag | Description |

@@ -1,5 +1,6 @@
 ### [olmocr](https://github.com/allenai/olmocr)
 tags: `#pdf2markdown`, `#llm`    
+inst: `AllenAI`
 deps: poppler-utils, [Qen2-VL-7B-Instruct](#Qen2-VL-7B-Instruct)
 date: Feb 2025  
 live: https://olmocr.allenai.org/  

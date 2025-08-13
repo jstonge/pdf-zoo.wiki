@@ -22,6 +22,7 @@
 - [Advanced OCR with Layout Analysis](Advanced-OCR-with-Layout-Analysis)
   - [surya](surya)
   - [donut](donut)
+  - [grobid](grobid)
 
 #### Specialized Tools
 - [OCR-Enabled Toolkits](OCR‐Enabled-Toolkits--Libraries-that-include-OCR-as-one-feature-among-many-document-processing-tools.)
@@ -33,6 +34,13 @@
   - [marker](marker)
   - [nougat](nougat)
   - [MinerU](MinerU)
+  - [s2orc-doc2json](s2orc-doc2json)
+
+#### Cloud Services
+- [Cloud Document Processing Services](Cloud-Document-Processing-Services)
+  - [Azure Document Intelligence](Azure-Document-Intelligence)
+  - [Google Document AI](Google-Document-AI)
+  - [AWS Textract](AWS-Textract)
 
 ### 🔧 Text Processing
 
