@@ -15,6 +15,7 @@ Based on extensive testing, here are some standout tools worth trying first:
 - **[PyMuPDF](PyMuPDF)** - Excellent documentation, cost-effective to run, and reliable for most PDF processing tasks  
 - **[surya](surya)** - Great performance with bounding boxes and preserved reading order for layout-aware extraction
 - **[s2orc-doc2json](s2orc-doc2json)** - Excellent for parsing and structuring academic papers down to the section level, with robust citation extraction
+- **[MinerU](MinerU)** - More complex but impressive at intelligently detecting and separating content from boilerplate text
 
 ## 🚀 Quick Start
 
