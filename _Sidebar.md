@@ -7,37 +7,39 @@
 ### 📚 OCR Categories
 
 #### Traditional OCR
-- [Traditional/Classic OCR Engines](Traditional-Classic-OCR-Engines)
-  - [tesseract](tesseract)
+- [tesseract](tesseract)
 
 #### Modern OCR
-- [Model-Based OCR](Model‐Based-OCR)
-  - [easyOCR](easyOCR)
-  - [textra](textra)
-  - [PaddleOCR](PaddleOCR)
-- [LLM-Based OCR](LLM‐Based-OCR)
-  - [GOT-ocr2](GOT-ocr2)
-  - [florence](florence)
-  - [kosmos-2.5](kosmos-2.5)
-  - [molmo](molmo)
-  - [olmocr](olmocr)
-- [Advanced OCR with Layout Analysis](Advanced-OCR-with-Layout-Analysis)
-  - [surya](surya)
-  - [donut](donut)
-  - [grobid](grobid)
-  - [publaynet](publaynet)
+**Model-Based:**
+- [easyOCR](easyOCR)
+- [textra](textra)
+- [PaddleOCR](PaddleOCR)
+
+**LLM-Based:**
+- [GOT-ocr2](GOT-ocr2)
+- [florence](florence)
+- [kosmos-2.5](kosmos-2.5)
+- [molmo](molmo)
+- [olmocr](olmocr)
+
+**Advanced Layout Analysis:**
+- [surya](surya)
+- [donut](donut)
+- [grobid](grobid)
+- [publaynet](publaynet)
 
 #### Specialized Tools
-- [OCR-Enabled Toolkits](OCR‐Enabled-Toolkits--Libraries-that-include-OCR-as-one-feature-among-many-document-processing-tools.)
-  - [OCRmyPDF](OCRmyPDF)
-  - [PyMuPDF](PyMuPDF)
-  - [docling](docling)
-  - [spacylayout](spacylayout)
-- [PDF-to-Markdown with OCR](PDF‐to‐Markdown-with-OCR)
-  - [marker](marker)
-  - [nougat](nougat)
-  - [MinerU](MinerU)
-  - [s2orc-doc2json](s2orc-doc2json)
+**OCR Toolkits:**
+- [OCRmyPDF](OCRmyPDF)
+- [PyMuPDF](PyMuPDF)
+- [docling](docling)
+- [spacylayout](spacylayout)
+
+**PDF-to-Markdown:**
+- [marker](marker)
+- [nougat](nougat)
+- [MinerU](MinerU)
+- [s2orc-doc2json](s2orc-doc2json)
 
 #### Cloud Services
 - [Cloud Document Processing Services](Cloud-Document-Processing-Services)
@@ -47,16 +49,17 @@
 
 ### 🔧 Text Processing
 
-- [Text Extraction (Not OCR)](Text-Extraction-(Not-OCR))
-  - [pdfminer.six](pdfminer.six)
-  - [pdfplumber](pdfplumber)
-  - [pypdf2](pypdf2)
-  - [pypdfium2](pypdfium2)
-  - [pdfium](pdfium)
-  - [PDF Extract Kit](PDF-Extract-Kit)
-- [Structuring Unstructured Text using LLMs](Structuring-unstructured-text-using-LLMs)
-  - [NuExtract](NuExtract)
-  - [langextract](langextract)
+**Text Extraction (Not OCR):**
+- [pdfminer.six](pdfminer.six)
+- [pdfplumber](pdfplumber)
+- [pypdf2](pypdf2)
+- [pypdfium2](pypdfium2)
+- [pdfium](pdfium)
+- [PDF Extract Kit](PDF-Extract-Kit)
+
+**Text Structuring with LLMs:**
+- [NuExtract](NuExtract)
+- [langextract](langextract)
 
 ### 📖 Reference
 

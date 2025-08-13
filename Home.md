@@ -18,22 +18,22 @@ Based on extensive testing, here are some standout tools worth trying first:
 
 ## 🚀 Quick Start
 
-Explore our curated collection of PDF and OCR tools organized by capability:
+Explore our curated collection organized by type and capability in the sidebar, or jump straight to these key categories:
 
-### 📚 [OCR Solutions](Model‐Based-OCR)
-- **[Traditional OCR](Traditional-Classic-OCR-Engines)** - Time-tested engines like Tesseract
-- **[Modern Neural OCR](Model‐Based-OCR)** - Deep learning-powered tools
-- **[LLM-Based OCR](LLM‐Based-OCR)** - Latest multimodal language models
-- **[Layout Analysis](Advanced-OCR-with-Layout-Analysis)** - Advanced document understanding
+### 📚 OCR Solutions
+- **Traditional OCR** - Time-tested engines like [tesseract](tesseract)
+- **Model-Based OCR** - Deep learning tools: [easyOCR](easyOCR), [PaddleOCR](PaddleOCR), [textra](textra)
+- **LLM-Based OCR** - Vision-language models: [olmocr](olmocr), [GOT-ocr2](GOT-ocr2), [florence](florence)
+- **Layout Analysis** - Structure-aware: [surya](surya), [grobid](grobid), [publaynet](publaynet)
 
-### 🔧 [Processing Tools](OCR‐Enabled-Toolkits--Libraries-that-include-OCR-as-one-feature-among-many-document-processing-tools.)
-- **[OCR Toolkits](OCR‐Enabled-Toolkits--Libraries-that-include-OCR-as-one-feature-among-many-document-processing-tools.)** - Multi-purpose libraries
-- **[PDF to Markdown](PDF‐to‐Markdown-with-OCR)** - Conversion specialists
-- **[Text Extraction](Text-Extraction-(Not-OCR))** - Non-OCR text extraction
-- **[Text Structuring](Structuring-unstructured-text-using-LLMs)** - LLM-powered data extraction
+### 🔧 Processing Tools
+- **OCR Toolkits** - [PyMuPDF](PyMuPDF), [docling](docling), [OCRmyPDF](OCRmyPDF)
+- **PDF to Markdown** - [marker](marker), [s2orc-doc2json](s2orc-doc2json), [nougat](nougat)
+- **Text Extraction** - [pdfplumber](pdfplumber), [pdfminer.six](pdfminer.six), [pypdf2](pypdf2)
+- **Text Structuring** - [NuExtract](NuExtract), [langextract](langextract)
 
 ### ☁️ [Cloud Services](Cloud-Document-Processing-Services)
-- **[Cloud Document Processing](Cloud-Document-Processing-Services)** - Enterprise managed APIs
+- **Enterprise APIs** - [Azure Document Intelligence](Azure-Document-Intelligence), [AWS Textract](AWS-Textract), [Google Document AI](Google-Document-AI)
 
 ## 📋 Entry Format
 

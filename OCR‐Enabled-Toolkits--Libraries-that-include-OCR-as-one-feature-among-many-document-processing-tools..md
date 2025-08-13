@@ -1,4 +1,0 @@
-- [OCRmyPDF](OCRmyPDF)
-- [PyMuPDF](PyMuPDF)
-- [docling](docling)
-- [spacylayout](spacylayout)

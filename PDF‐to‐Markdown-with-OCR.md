@@ -1,4 +1,0 @@
-- [marker](marker)
-- [nougat](nougat)
-- [MinerU](MinerU)
-- [s2orc-doc2json](s2orc-doc2json)
