@@ -10,7 +10,7 @@ conda create -n MinerU python=3.10
 conda activate MinerU
 pip install -U magic-pdf[full] --extra-index-url https://wheels.myhloli.com
 ```
-> Comprehensive PDF processing pipeline with OCR, layout analysis, and markdown conversion.
+> Comprehensive PDF processing pipeline with OCR, layout analysis, and markdown conversion. **Limitation: Complex setup and requires specific environment configuration.**
 
 The output might look something like that, identifying the different markdown objects:
 
