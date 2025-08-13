@@ -14,6 +14,7 @@ Based on extensive testing, here are some standout tools worth trying first:
 - **[olmocr](olmocr)** - Currently one of the most accurate OCR tools available, leveraging cutting-edge vision-language models
 - **[PyMuPDF](PyMuPDF)** - Excellent documentation, cost-effective to run, and reliable for most PDF processing tasks  
 - **[surya](surya)** - Great performance with bounding boxes and preserved reading order for layout-aware extraction
+- **[s2orc-doc2json](s2orc-doc2json)** - Excellent for parsing and structuring academic papers down to the section level, with robust citation extraction
 
 ## 🚀 Quick Start
 
