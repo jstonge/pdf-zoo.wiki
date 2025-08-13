@@ -1,6 +1,3 @@
-### [PaddlePaddle](https://github.com/PaddlePaddle/Paddle)
-> Practical ultra lightweight OCR system, support 80+ languages recognition, provide data annotation and synthesis tools, support training and deployment among server, mobile, embedded and IoT devices
-
 ### [StructEqTable Deploy](https://github.com/UniModal4Reasoning/StructEqTable-Deploy)
 
 ### [UniMERNet](https://github.com/opendatalab/UniMERNet)
@@ -14,3 +11,7 @@
 ### [unilm](https://github.com/microsoft/unilm)
 
 ### [Qen2-VL-7B-Instruct](https://huggingface.co/Qwen/Qwen2-VL-7B-Instruct)
+
+### [SmolDocling-256M-preview](https://huggingface.co/ds4sd/SmolDocling-256M-preview)
+
+### [NuExtract-2.0-2B](https://huggingface.co/numind/NuExtract-2.0-2B)

@@ -84,7 +84,7 @@ Our classification system helps you find tools by type and functionality:
 | `#multilingual` | Multi-language support |
 | `#structuring` | Unstructured to structured text |
 | `#gpu` | GPU acceleration support |
-| `addTextLayer` | Adds searchable text layers to PDFs |
+| `#addTextLayer` | Adds searchable text layers to PDFs |
 
 ## 🤝 Contributing
 
