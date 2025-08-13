@@ -49,7 +49,7 @@ paper: https://arxiv.org/abs/paper-id
 date: Month Year  
 live: https://demo-url.com  
 models: [model_name](link)  
-limitations: Brief description of constraints or downsides
+limitations: Brief description of constraints or downsides   
 > Brief description of capabilities and key strengths
 
 <img src="workflow-diagram.png" alt="Tool workflow" width="600">

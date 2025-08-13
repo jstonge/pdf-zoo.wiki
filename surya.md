@@ -1,6 +1,6 @@
 ### [surya](https://github.com/VikParuchuri/surya) 
 tags: `#model-based`, `#readingOrder`, `#layoutAnalysis`  
-deps: [Donut](#donut)
+deps: [Donut](#donut)   
 > Modern OCR with advanced layout analysis and reading order detection.
 
 For example, the output of some contract might look like:
