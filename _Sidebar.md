@@ -23,6 +23,7 @@
   - [surya](surya)
   - [donut](donut)
   - [grobid](grobid)
+  - [publaynet](publaynet)
 
 #### Specialized Tools
 - [OCR-Enabled Toolkits](OCR‐Enabled-Toolkits--Libraries-that-include-OCR-as-one-feature-among-many-document-processing-tools.)

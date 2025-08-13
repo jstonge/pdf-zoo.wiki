@@ -1,1 +1,1 @@
-📝 This wiki was organized and structured with assistance from Claude AI
+📝 This wiki was organized and structured with assistance from [Claude](https://claude.ai)
