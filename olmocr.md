@@ -3,7 +3,7 @@ tags: `#pdf2markdown`, `#llm`
 inst: `AllenAI`  
 deps: poppler-utils  
 date: Feb 2025  
-models: [Qen2-VL-7B-Instruct](Relevant-Models#Qen2-VL-7B-Instruct) 
+models: [Qen2-VL-7B-Instruct](Relevant-Models#Qen2-VL-7B-Instruct)  
 live: https://olmocr.allenai.org/  
 paper: https://arxiv.org/abs/2502.18443  
 limitations: Requires significant GPU resources for local deployment  
