@@ -33,7 +33,7 @@ Explore our curated collection organized by type and capability in the sidebar, 
 - **Text Extraction** - [pdfplumber](pdfplumber), [pdfminer.six](pdfminer.six), [pypdf2](pypdf2)
 - **Text Structuring** - [NuExtract](NuExtract), [langextract](langextract)
 
-### ☁️ [Cloud Services](Cloud-Document-Processing-Services)
+### ☁️ Cloud Services
 - **Enterprise APIs** - [Azure Document Intelligence](Azure-Document-Intelligence), [AWS Textract](AWS-Textract), [Google Document AI](Google-Document-AI)
 
 ## 📋 Entry Format
@@ -49,6 +49,7 @@ paper: https://arxiv.org/abs/paper-id
 date: Month Year  
 live: https://demo-url.com  
 models: [model_name](link)  
+limitations: Brief description of constraints or downsides
 > Brief description of capabilities and key strengths
 
 <img src="workflow-diagram.png" alt="Tool workflow" width="600">

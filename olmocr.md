@@ -5,7 +5,8 @@ deps: poppler-utils, [Qen2-VL-7B-Instruct](#Qen2-VL-7B-Instruct)
 date: Feb 2025  
 live: https://olmocr.allenai.org/  
 paper: https://arxiv.org/abs/2502.18443
-> LLM-based approach for converting PDFs to markdown with OCR capabilities. **Limitation: Requires significant GPU resources for local deployment.**
+limitations: Requires significant GPU resources for local deployment
+> LLM-based approach for converting PDFs to markdown with OCR capabilities.
 
 OLMOcr provides a cool innovation note in their technical report, called "document anchoring":
 

@@ -42,10 +42,9 @@
 - [s2orc-doc2json](s2orc-doc2json)
 
 #### Cloud Services
-- [Cloud Document Processing Services](Cloud-Document-Processing-Services)
-  - [Azure Document Intelligence](Azure-Document-Intelligence)
-  - [Google Document AI](Google-Document-AI)
-  - [AWS Textract](AWS-Textract)
+- [Azure Document Intelligence](Azure-Document-Intelligence)
+- [Google Document AI](Google-Document-AI)
+- [AWS Textract](AWS-Textract)
 
 ### 🔧 Text Processing
 
