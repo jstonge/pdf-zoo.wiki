@@ -15,17 +15,15 @@ models: [model_name](#model_name)
 ```
 
 where dependencies are other libraries in the document and tags can be found in the following TAGxonomy
-
-<details><summary>TAGxonomy!</summary>
 	
-## Primary Category Tags
+#### Primary Category Tags
 - `#trad` - Traditional/classic OCR approaches
 - `#model-based` - Modern neural network-based OCR
 - `#llm` - Large language model-based OCR
 - `#toolkit` - Multi-purpose libraries with various features
 - `#ocr-free` - Transformer models that bypass traditional OCR steps
 
-## Functionality Tags
+#### Functionality Tags
 - `#readingOrder` - Tools that determine text reading sequence
 - `#layoutAnalysis` - Document layout understanding and analysis
 - `#pdf2markdown` - PDF to markdown conversion
@@ -39,4 +37,3 @@ where dependencies are other libraries in the document and tags can be found in 
 - `#structuring` - Converting unstructured text to structured data
 - `#gpu` - GPU acceleration support
 - `addTextLayer` - Adds searchable text layers to PDFs (note: no # symbol)
-</details>
