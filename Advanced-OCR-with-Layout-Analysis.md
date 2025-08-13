@@ -6,7 +6,3 @@ deps: [Donut](#donut)
 ### [donut](https://github.com/clovaai/donut/)
 tags: `#ocr-free`
 > Document understanding transformer that processes documents without traditional OCR preprocessing.
-
-## OCR-Enabled Toolkits
-
-Libraries that include OCR as one feature among many document processing tools.
