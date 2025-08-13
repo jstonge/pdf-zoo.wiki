@@ -9,11 +9,11 @@
   - [tesseract](tesseract)
 
 #### Modern OCR
-- [Modern Model-Based OCR](Modern-Model‐Based-OCR)
+- [Model-Based OCR](Model‐Based-OCR)
   - [easyOCR](easyOCR)
   - [textra](textra)
   - [PaddleOCR](PaddleOCR)
-- [Modern LLM-Based OCR](Modern-LLM‐Based-OCR)
+- [LLM-Based OCR](LLM‐Based-OCR)
   - [GOT-ocr2](GOT-ocr2)
   - [florence](florence)
   - [kosmos-2.5](kosmos-2.5)
