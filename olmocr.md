@@ -1,8 +1,9 @@
 ### [olmocr](https://github.com/allenai/olmocr)
 tags: `#pdf2markdown`, `#llm`  
 inst: `AllenAI`  
-deps: poppler-utils, [Qen2-VL-7B-Instruct](#Qen2-VL-7B-Instruct)  
+deps: poppler-utils
 date: Feb 2025  
+models: [Qen2-VL-7B-Instruct](#Qen2-VL-7B-Instruct)  
 live: https://olmocr.allenai.org/  
 paper: https://arxiv.org/abs/2502.18443  
 limitations: Requires significant GPU resources for local deployment  
