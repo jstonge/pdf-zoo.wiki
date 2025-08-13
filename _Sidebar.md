@@ -2,6 +2,8 @@
 
 ### 🏠 [Home](Home)
 
+### 🧩 [The Challenge](The-PDF-Parsing-Challenge)
+
 ### 📚 OCR Categories
 
 #### Traditional OCR
